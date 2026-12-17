@@ -1,0 +1,13 @@
+{
+  "name": "komposter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PWA zur Erfassung von Kompost-Anlieferungen",
+  "scripts": {
+    "test": "playwright test",
+    "serve": "python3 -m http.server 4173 --bind 127.0.0.1 --directory docs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}

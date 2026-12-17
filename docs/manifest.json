@@ -1,0 +1,35 @@
+{
+  "id": "./",
+  "name": "Kompost – Anlieferung erfassen",
+  "short_name": "Kompost",
+  "description": "Anlieferungen unkompliziert erfassen: Mengen wählen, offline zwischenspeichern und automatisch übertragen.",
+  "lang": "de",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#F4F0E7",
+  "theme_color": "#F4F0E7",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
